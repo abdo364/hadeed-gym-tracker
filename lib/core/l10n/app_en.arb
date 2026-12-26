@@ -1,0 +1,213 @@
+{
+  "@@locale": "en",
+  "appTitle": "Hadeed",
+  "navHome": "Home",
+  "navTemplates": "Routines",
+  "navProgress": "Progress",
+  "navSettings": "Settings",
+
+  "homeGreeting": "Ready to lift?",
+  "homeStartEmpty": "Start Empty Workout",
+  "homeResumeWorkout": "Resume Workout",
+  "homeActiveSince": "In progress",
+  "homeWorkoutsThisWeek": "This week",
+  "homeYourRoutines": "Your Routines",
+  "homeSeeAll": "See all",
+  "homeNoRoutines": "No routines yet. Create your first one!",
+  "homeBackupReminderTitle": "Time for a backup",
+  "homeBackupReminderBody": "Keep your workouts safe — export a backup copy.",
+  "homeBackupNow": "Backup now",
+  "homeExercisesCount": "{count} exercises",
+  "@homeExercisesCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "routinesTitle": "Workout Routines",
+  "routinesNew": "New Routine",
+  "routinesEdit": "Edit Routine",
+  "routinesNameHint": "Routine name (e.g. Push, Pull, Legs)",
+  "routinesAddExercise": "Add Exercise",
+  "routinesStart": "Start",
+  "routinesSave": "Save Routine",
+  "routinesDelete": "Delete",
+  "routinesDeleteConfirm": "Delete \"{name}\"? Your past workout history won't be affected.",
+  "@routinesDeleteConfirm": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "routinesTargetSets": "Sets",
+  "routinesTargetReps": "Reps",
+  "routinesRestSeconds": "Rest (s)",
+  "routinesEmpty": "Tap + to build your first workout routine.",
+  "routinesNameRequired": "Please enter a routine name",
+
+  "exercisesTitle": "Exercise Library",
+  "exercisesSearchHint": "Search exercises...",
+  "exercisesNew": "New Exercise",
+  "exercisesEdit": "Edit Exercise",
+  "exercisesNameAr": "Name (Arabic)",
+  "exercisesNameEn": "Name (English)",
+  "exercisesMuscleGroup": "Muscle Group",
+  "exercisesEquipment": "Equipment Type",
+  "exercisesDefaultRest": "Default Rest (seconds)",
+  "exercisesNote": "Persistent Note",
+  "exercisesNoteHint": "e.g. Seat on 4, wide grip...",
+  "exercisesDeleteConfirm": "Delete \"{name}\"? Past logs referencing it will be archived.",
+  "@exercisesDeleteConfirm": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "exercisesAll": "All",
+  "exercisesPerHand": "per hand",
+  "exercisesBodyweightHint": "added weight (0 = BW)",
+  "exercisesTimeSeconds": "sec",
+  "exercisesNameRequired": "Please enter at least one name",
+  "exercisesEmpty": "No matching exercises",
+  "exercisesCustomBadge": "Custom",
+
+  "muscleChest": "Chest",
+  "muscleBack": "Back",
+  "muscleShoulders": "Shoulders",
+  "muscleLegs": "Legs",
+  "muscleArms": "Arms",
+  "muscleCore": "Core",
+
+  "equipBarbell": "Barbell",
+  "equipDumbbell": "Dumbbell (per hand)",
+  "equipBodyweight": "Bodyweight",
+  "equipTime": "Time-based",
+
+  "workoutDefaultName": "Quick Workout",
+  "workoutFinish": "Finish",
+  "workoutDiscard": "Discard Workout",
+  "workoutDiscardConfirm": "Discard this workout? Unsaved sets will be lost.",
+  "workoutAddExercise": "Add Exercise",
+  "workoutAddSet": "Add Set",
+  "workoutSet": "Set",
+  "workoutWeightKg": "kg",
+  "workoutReps": "Reps",
+  "workoutSeconds": "Sec",
+  "workoutLastTime": "Last time: {summary}",
+  "@workoutLastTime": {
+    "placeholders": {
+      "summary": { "type": "String" }
+    }
+  },
+  "workoutNoLastTime": "First time logging this exercise",
+  "workoutWarmup": "Warm-up",
+  "workoutDrop": "Drop",
+  "workoutWorking": "Working",
+  "workoutSetDeleted": "Set deleted",
+  "workoutUndo": "Undo",
+  "workoutRemoveExercise": "Remove exercise",
+  "workoutCompleteEmpty": "Log at least one set before finishing.",
+  "workoutSaved": "Workout saved!",
+  "workoutSetsDone": "{done}/{total} sets",
+  "@workoutSetsDone": {
+    "placeholders": {
+      "done": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+
+  "summaryTitle": "Workout Complete!",
+  "summaryDuration": "Duration",
+  "summaryVolume": "Volume",
+  "summarySets": "Sets",
+  "summaryDone": "Done",
+  "summaryNewPrs": "New PRs",
+
+  "restTimerTitle": "Rest Timer",
+  "restTimerRemaining": "Rest",
+  "restTimerSkip": "Skip",
+  "restTimerDoneTitle": "Rest finished!",
+  "restTimerDoneBody": "Time for your next set. Let's go!",
+  "restTimerMinus15": "-15s",
+  "restTimerPlus15": "+15s",
+  "restTimerTapToExpand": "Tap to expand",
+
+  "progressTitle": "Progress",
+  "progressComingPhase2": "Charts & PR tracking arrive in Phase 2!",
+  "progressWorkoutsTotal": "Total workouts",
+  "progressRecentWorkouts": "Recent Workouts",
+  "progressNoWorkouts": "Finish your first workout to see history here.",
+  "progressSetsCount": "{count} sets",
+  "@progressSetsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "settingsTitle": "Settings",
+  "settingsLanguage": "Language",
+  "settingsArabic": "العربية (مصري)",
+  "settingsEnglish": "English",
+  "settingsRestDefault": "Default Rest Timer",
+  "settingsSecondsShort": "{s}s",
+  "@settingsSecondsShort": {
+    "placeholders": {
+      "s": { "type": "int" }
+    }
+  },
+  "settingsBackupSection": "Backup & Restore",
+  "settingsExportBackup": "Export Backup",
+  "settingsExportSubtitle": "Save or share a JSON copy of all your data",
+  "settingsImportBackup": "Import Backup",
+  "settingsImportSubtitle": "Restore from a saved backup file (preview first)",
+  "settingsWeeklyReminder": "Weekly Backup Reminder",
+  "settingsWeeklyReminderSub": "Local notification every 7 days",
+  "settingsLastBackup": "Last backup: {date}",
+  "@settingsLastBackup": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "settingsNeverBackedUp": "Never backed up yet",
+  "settingsLibrarySection": "Exercises & Tools",
+  "settingsManageExercises": "Exercise Library",
+  "settingsManageExercisesSub": "Add, edit, notes & rest timers",
+  "settingsAboutSection": "About",
+  "settingsOfflineBadge": "100% Offline • Stored locally in SQLite",
+
+  "backupImportTitle": "Import Backup Preview",
+  "backupImportDate": "Backup date: {date}",
+  "@backupImportDate": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "backupImportWarning": "Nothing will be overwritten unless you choose Replace.",
+  "backupStatsLabel": "Backup file",
+  "backupCurrentLabel": "Current data",
+  "backupWorkouts": "Workouts",
+  "backupSets": "Sets",
+  "backupTemplates": "Routines",
+  "backupExercises": "Exercises",
+  "backupBodyWeights": "Body weights",
+  "backupMerge": "Merge",
+  "backupReplace": "Replace All",
+  "backupReplaceConfirmTitle": "Replace all local data?",
+  "backupReplaceConfirmBody": "This deletes your current data and replaces it with the backup file. Are you sure?",
+  "backupExportSuccess": "Backup exported!",
+  "backupImportSuccess": "Backup imported!",
+  "backupInvalidFile": "Invalid backup file: {error}",
+  "@backupInvalidFile": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "backupReminderNotifTitle": "Weekly backup reminder",
+  "backupReminderNotifBody": "Export a backup copy of your Hadeed workouts to keep them safe.",
+
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "edit": "Edit",
+  "confirm": "Confirm",
+  "ok": "OK",
+  "kg": "kg"
+}

@@ -1,0 +1,213 @@
+{
+  "@@locale": "ar",
+  "appTitle": "حديد",
+  "navHome": "الرئيسية",
+  "navTemplates": "الجداول",
+  "navProgress": "التقدّم",
+  "navSettings": "الإعدادات",
+
+  "homeGreeting": "جاهز للحديد النهاردة؟",
+  "homeStartEmpty": "ابدأ تمرين فاضي",
+  "homeResumeWorkout": "كمّل التمرين",
+  "homeActiveSince": "شغّال دلوقتي",
+  "homeWorkoutsThisWeek": "الأسبوع ده",
+  "homeYourRoutines": "جداولك",
+  "homeSeeAll": "عرض الكل",
+  "homeNoRoutines": "لسه مفيش جداول. اعمل أول جدول ليك!",
+  "homeBackupReminderTitle": "وقت النسخة الاحتياطية",
+  "homeBackupReminderBody": "حافظ على تمارينك — احفظ نسخة احتياطية دلوقتي.",
+  "homeBackupNow": "احفظ دلوقتي",
+  "homeExercisesCount": "{count} تمارين",
+  "@homeExercisesCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "routinesTitle": "جداول التمرين",
+  "routinesNew": "جدول جديد",
+  "routinesEdit": "تعديل الجدول",
+  "routinesNameHint": "اسم الجدول (مثلاً: دفع، سحب، رجل)",
+  "routinesAddExercise": "ضيف تمرين",
+  "routinesStart": "ابدأ",
+  "routinesSave": "حفظ الجدول",
+  "routinesDelete": "مسح",
+  "routinesDeleteConfirm": "تمسح \"{name}\"؟ سجل تمارينك القديمة مش هيتأثر.",
+  "@routinesDeleteConfirm": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "routinesTargetSets": "مجموعات",
+  "routinesTargetReps": "عدّات",
+  "routinesRestSeconds": "راحة (ث)",
+  "routinesEmpty": "دوس + عشان تعمل أول جدول تمرين.",
+  "routinesNameRequired": "اكتب اسم للجدول الأول",
+
+  "exercisesTitle": "مكتبة التمارين",
+  "exercisesSearchHint": "دوّر على تمرين...",
+  "exercisesNew": "تمرين جديد",
+  "exercisesEdit": "تعديل التمرين",
+  "exercisesNameAr": "الاسم (عربي)",
+  "exercisesNameEn": "الاسم (إنجليزي)",
+  "exercisesMuscleGroup": "العضلة",
+  "exercisesEquipment": "نوع الأداة",
+  "exercisesDefaultRest": "وقت الراحة الافتراضي (ثانية)",
+  "exercisesNote": "ملاحظة ثابتة للتمرين",
+  "exercisesNoteHint": "مثلاً: الكرسي على 4، قبضة واسعة...",
+  "exercisesDeleteConfirm": "تمسح \"{name}\"؟ السجلات القديمة هتفضل محفوظة.",
+  "@exercisesDeleteConfirm": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "exercisesAll": "الكل",
+  "exercisesPerHand": "لليد الواحدة",
+  "exercisesBodyweightHint": "وزن إضافي (0 = وزن الجسم)",
+  "exercisesTimeSeconds": "ث",
+  "exercisesNameRequired": "اكتب اسم واحد على الأقل",
+  "exercisesEmpty": "مفيش تمارين مطابقة للبحث",
+  "exercisesCustomBadge": "مخصّص",
+
+  "muscleChest": "صدر",
+  "muscleBack": "ضهر",
+  "muscleShoulders": "كتف",
+  "muscleLegs": "رجل",
+  "muscleArms": "ذراع",
+  "muscleCore": "بطن",
+
+  "equipBarbell": "بار",
+  "equipDumbbell": "دمبل (لليد الواحدة)",
+  "equipBodyweight": "وزن الجسم",
+  "equipTime": "بالوقت",
+
+  "workoutDefaultName": "تمرين سريع",
+  "workoutFinish": "إنهاء",
+  "workoutDiscard": "إلغاء التمرين",
+  "workoutDiscardConfirm": "تلغي التمرين ده؟ المجموعات اللي مش محفوظة هتروح.",
+  "workoutAddExercise": "ضيف تمرين",
+  "workoutAddSet": "مجموعة +",
+  "workoutSet": "#",
+  "workoutWeightKg": "كجم",
+  "workoutReps": "عدّات",
+  "workoutSeconds": "ث",
+  "workoutLastTime": "آخر مرة: {summary}",
+  "@workoutLastTime": {
+    "placeholders": {
+      "summary": { "type": "String" }
+    }
+  },
+  "workoutNoLastTime": "أول مرة تسجّل التمرين ده",
+  "workoutWarmup": "تسخين",
+  "workoutDrop": "دروب",
+  "workoutWorking": "أساسية",
+  "workoutSetDeleted": "اتمسحت المجموعة",
+  "workoutUndo": "تراجع",
+  "workoutRemoveExercise": "شيل التمرين",
+  "workoutCompleteEmpty": "سجّل مجموعة واحدة على الأقل قبل الإنهاء.",
+  "workoutSaved": "التمرين اتحفظ!",
+  "workoutSetsDone": "{done}/{total} مجموعة",
+  "@workoutSetsDone": {
+    "placeholders": {
+      "done": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+
+  "summaryTitle": "عاش يا بطل!",
+  "summaryDuration": "المدة",
+  "summaryVolume": "الحجم الكلي",
+  "summarySets": "المجموعات",
+  "summaryDone": "تمام",
+  "summaryNewPrs": "PRs جديدة",
+
+  "restTimerTitle": "مؤقت الراحة",
+  "restTimerRemaining": "راحة",
+  "restTimerSkip": "تخطي",
+  "restTimerDoneTitle": "الراحة خلصت!",
+  "restTimerDoneBody": "يلا المجموعة الجاية! شد حيلك 💪",
+  "restTimerMinus15": "-15ث",
+  "restTimerPlus15": "+15ث",
+  "restTimerTapToExpand": "دوس للتكبير",
+
+  "progressTitle": "التقدّم",
+  "progressComingPhase2": "الرسوم البيانية والـ PRs جاية في المرحلة التانية!",
+  "progressWorkoutsTotal": "إجمالي التمارين",
+  "progressRecentWorkouts": "آخر التمارين",
+  "progressNoWorkouts": "خلّص أول تمرين ليك عشان يظهر هنا.",
+  "progressSetsCount": "{count} مجموعة",
+  "@progressSetsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+
+  "settingsTitle": "الإعدادات",
+  "settingsLanguage": "اللغة",
+  "settingsArabic": "العربية (مصري)",
+  "settingsEnglish": "English",
+  "settingsRestDefault": "مؤقت الراحة الافتراضي",
+  "settingsSecondsShort": "{s}ث",
+  "@settingsSecondsShort": {
+    "placeholders": {
+      "s": { "type": "int" }
+    }
+  },
+  "settingsBackupSection": "النسخ الاحتياطي والاستعادة",
+  "settingsExportBackup": "تصدير نسخة احتياطية",
+  "settingsExportSubtitle": "احفظ أو شارك ملف JSON لكل بياناتك",
+  "settingsImportBackup": "استيراد نسخة احتياطية",
+  "settingsImportSubtitle": "استرجع بياناتك من ملف محفوظ (مع معاينة قبل التنفيذ)",
+  "settingsWeeklyReminder": "تذكير أسبوعي بالنسخ الاحتياطي",
+  "settingsWeeklyReminderSub": "إشعار محلي كل 7 أيام",
+  "settingsLastBackup": "آخر نسخة احتياطية: {date}",
+  "@settingsLastBackup": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "settingsNeverBackedUp": "لسه ما عملتش نسخة احتياطية",
+  "settingsLibrarySection": "التمارين والأدوات",
+  "settingsManageExercises": "مكتبة التمارين",
+  "settingsManageExercisesSub": "إضافة وتعديل وملاحظات وأوقات راحة",
+  "settingsAboutSection": "عن التطبيق",
+  "settingsOfflineBadge": "أوفلاين 100% • بياناتك محفوظة محلياً (SQLite)",
+
+  "backupImportTitle": "معاينة استيراد النسخة الاحتياطية",
+  "backupImportDate": "تاريخ النسخة: {date}",
+  "@backupImportDate": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "backupImportWarning": "مش هيتمسح أي حاجة إلا لو اخترت استبدال الكل.",
+  "backupStatsLabel": "ملف النسخة",
+  "backupCurrentLabel": "بياناتك الحالية",
+  "backupWorkouts": "تمارين",
+  "backupSets": "مجموعات",
+  "backupTemplates": "جداول",
+  "backupExercises": "أنواع تمارين",
+  "backupBodyWeights": "قياسات وزن",
+  "backupMerge": "دمج",
+  "backupReplace": "استبدال الكل",
+  "backupReplaceConfirmTitle": "استبدال كل البيانات؟",
+  "backupReplaceConfirmBody": "الاختيار ده هيمسح بياناتك الحالية ويحط مكانها بيانات الملف. متأكد؟",
+  "backupExportSuccess": "تم تصدير النسخة الاحتياطية!",
+  "backupImportSuccess": "تم استيراد البيانات بنجاح!",
+  "backupInvalidFile": "ملف النسخة مش سليم: {error}",
+  "@backupInvalidFile": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "backupReminderNotifTitle": "تذكير النسخة الاحتياطية الأسبوعية",
+  "backupReminderNotifBody": "اعمل نسخة احتياطية لتمارينك في حديد عشان تحافظ على بياناتك.",
+
+  "cancel": "إلغاء",
+  "save": "حفظ",
+  "delete": "مسح",
+  "edit": "تعديل",
+  "confirm": "تأكيد",
+  "ok": "تمام",
+  "kg": "كجم"
+}
